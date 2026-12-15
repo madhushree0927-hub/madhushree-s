@@ -1,0 +1,89 @@
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            background-color: white;
+            text-align: center;
+            font-family: Arial;
+        }
+
+        h1 {
+            color: black;
+        }
+
+        form {
+            border: 2px solid black;
+            padding: 20px;
+            width: 400px;
+            margin: 30px auto;
+            border-radius: 10px;
+            background-color: white;
+            text-align: left;
+        }
+
+        input, select, textarea {
+            padding: 8px;
+            margin: 8px;
+        }
+
+        button {
+            background-color: black;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form>
+
+        <label>Student Registration ID:</label>
+        <input type="text" placeholder="Enter ID">
+        <br><br>
+
+        <label>Student Name:</label>
+        <input type="text" placeholder="Enter name">
+        <br><br>
+
+        <label>Student phone number:</label>
+        <input type="tel" placeholder="Enter phone number">
+        <br><br>
+
+        <label>Student Course:</label>
+        <select>
+            <option>MCA</option>
+            <option>MBA</option>
+        </select>
+        <br><br>
+
+        <label>Student Address:</label>
+        <textarea rows="3" cols="25"></textarea>
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+        <br><br>
+
+        <label>Student Resume:</label>
+        <input type="file">
+        <br><br>
+
+        <label>Student Feedback:</label>
+        <textarea rows="3" cols="25" placeholder="Enter feedback"></textarea>
+        <br><br>
+
+        <button>Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+</html>
