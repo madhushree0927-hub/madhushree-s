@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Marks Grading System</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #eef2ff;
+            padding: 50px;
+        }
+
+        .box {
+            background: white;
+            padding: 30px;
+            max-width: 350px;
+            margin: auto;
+            border-radius: 12px;
+            box-shadow: 0 0 10px #ccc;
+        }
+
+        input {
+            padding: 12px;
+            width: 80%;
+            margin: 15px;
+            font-size: 18px;
+        }
+
+        #result {
+            font-size: 24px;
+            font-weight: bold;
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Marks Grading System</h2>
+
+    <input type="number" id="marks"
+        placeholder="Enter marks"
+        min="0" max="100"
+        oninput="gradeMarks()">
+
+    <h3 id="result">Your Grade</h3>
+</div>
+
+<script>
+function gradeMarks() {
+    let marks = document.getElementById("marks").value;
+    let result = document.getElementById("result");
+
+    if (marks === "") {
+        result.innerHTML = "Your Grade";
+        return;
+    }
+
+    marks = Number(marks);
+
+    if (marks < 0 || marks > 100) {
+        result.innerHTML = "Enter marks between 0-100";
+    }
+    else if (marks >= 90) {
+        result.innerHTML = "Grade: A+";
+    }
+    else if (marks >= 80) {
+        result.innerHTML = "Grade: A";
+    }
+    else if (marks >= 70) {
+        result.innerHTML = "Grade: B";
+    }
+    else if (marks >= 40) {
+        result.innerHTML = "Grade: C";
+    }
+    else {
+        result.innerHTML = "Grade:(Fail)";
+    }
+}
+</script>
+
+</body>
+</html>
